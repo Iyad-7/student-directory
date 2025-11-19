@@ -3,7 +3,7 @@
 A React app showcasing a student directory with reusable components, nested skill lists, and conditional rendering, built with Vite.
 
 ## Live Demo
-- **Live Website:** []
+- **Live Website:** [https://stupendous-douhua-5422f2.netlify.app]
 
 ## GitHub
 - **Repository:** [https://github.com/Iyad-7/student-directory.git]
